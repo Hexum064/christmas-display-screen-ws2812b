@@ -436,6 +436,17 @@ void gif_load()
     while(1)
     {
 
+        if (fno.fname[0] != 0)
+        {
+
+            fr = f_close(&fp);
+            if (fr != FR_OK)
+            {
+                printf("Could not close file %s\n\t%s (%d)\n", FRESULT_str(fr), fr);
+                printf("could not close file %s\n", fno.fname); 
+                continue;
+            }
+        }
 
         if (dir.pat[0] == 0)
         {
@@ -485,16 +496,6 @@ void gif_load()
         if (cur_gif)
         {
             gd_close_gif(cur_gif);
-        }
-
-        if (&fp)
-        {
-            fr = f_close(&fp);
-            if (fr != FR_OK)
-            {
-                printf("Could not close file %s\n\t%s (%d)\n", FRESULT_str(fr), fr);
-                continue;
-            }
         }
 
         fr = f_open(&fp, fno.fname, FA_READ);
