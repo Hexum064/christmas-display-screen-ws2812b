@@ -487,6 +487,16 @@ void gif_load()
             gd_close_gif(cur_gif);
         }
 
+        if (&fp)
+        {
+            fr = f_close(&fp);
+            if (fr != FR_OK)
+            {
+                printf("Could not close file %s\n\t%s (%d)\n", FRESULT_str(fr), fr);
+                continue;
+            }
+        }
+
         fr = f_open(&fp, fno.fname, FA_READ);
 
         if (fr != FR_OK)
