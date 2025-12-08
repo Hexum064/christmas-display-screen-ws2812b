@@ -53,7 +53,7 @@
 #define DISP_IO_6 14
 #define DISP_IO_7 15
 
-#define DISP_OE_IO_A 2
+#define DISP_OE_IO_A 27
 #define DISP_OE_IO_B 3
 #define DISP_OE_IO_C 4
 #define DISP_OE_IO_D 5
