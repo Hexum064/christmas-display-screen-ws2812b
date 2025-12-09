@@ -2636,16 +2636,21 @@ CMakeFiles/gif_screen_driver.dir/C_/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_
   C:/VSARM/sdk/pico/pico-sdk/src/common/pico_time/include/pico/time.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/dreq.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/timer.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/timer.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_sync/include/hardware/sync.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_timer/include/hardware/timer.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_platform/include/pico/platform.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_printf/include/pico/printf.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio/driver.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
   generated/pico_base/pico/config_autogen.h \
   generated/pico_base/pico/version.h \
@@ -2686,6 +2691,58 @@ CMakeFiles/gif_screen_driver.dir/C_/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_
   C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/sys/types.h \
   C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/time.h \
   C:/VSARM/armcc/10\ 2021.10/lib/gcc/arm-none-eabi/10.3.1/include/stdarg.h \
+  C:/VSARM/armcc/10\ 2021.10/lib/gcc/arm-none-eabi/10.3.1/include/stdbool.h \
+  C:/VSARM/armcc/10\ 2021.10/lib/gcc/arm-none-eabi/10.3.1/include/stddef.h \
+  C:/VSARM/armcc/10\ 2021.10/lib/gcc/arm-none-eabi/10.3.1/include/stdint.h
+
+CMakeFiles/gif_screen_driver.dir/C_/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.obj: C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c \
+  C:/VSARM/sdk/pico/pico-sdk/src/boards/include/boards/pico.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/cmsis/include/cmsis/rename_exceptions.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_base/include/pico.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_base/include/pico/assert.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_base/include/pico/config.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_base/include/pico/error.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_base/include/pico/types.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/code.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/defs.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/structure.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/addressmap.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/dreq.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/intctrl.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/io_bank0.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/m0plus.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/pads_bank0.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/uart.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/interp.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/iobank0.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/padsbank0.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/sio.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/uart.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_platform/include/pico/platform.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio/driver.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h \
+  generated/pico_base/pico/config_autogen.h \
+  generated/pico_base/pico/version.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/_ansi.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/_newlib_version.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/assert.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/machine/_default_types.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/machine/ieeefp.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/newlib.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/stdint.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/sys/_intsup.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/sys/_stdint.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/sys/cdefs.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/sys/config.h \
+  C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/sys/features.h \
   C:/VSARM/armcc/10\ 2021.10/lib/gcc/arm-none-eabi/10.3.1/include/stdbool.h \
   C:/VSARM/armcc/10\ 2021.10/lib/gcc/arm-none-eabi/10.3.1/include/stddef.h \
   C:/VSARM/armcc/10\ 2021.10/lib/gcc/arm-none-eabi/10.3.1/include/stdint.h
@@ -2960,10 +3017,6 @@ CMakeFiles/gif_screen_driver.dir/C_/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_
   C:/VSARM/sdk/pico/pico-sdk/src/common/pico_base/include/pico/config.h \
   C:/VSARM/sdk/pico/pico-sdk/src/common/pico_base/include/pico/error.h \
   C:/VSARM/sdk/pico/pico-sdk/src/common/pico_base/include/pico/types.h \
-  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info.h \
-  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/code.h \
-  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/defs.h \
-  C:/VSARM/sdk/pico/pico-sdk/src/common/pico_binary_info/include/pico/binary_info/structure.h \
   C:/VSARM/sdk/pico/pico-sdk/src/common/pico_stdlib/include/pico/stdlib.h \
   C:/VSARM/sdk/pico/pico-sdk/src/common/pico_time/include/pico/time.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/platform_defs.h \
@@ -2995,6 +3048,7 @@ CMakeFiles/gif_screen_driver.dir/C_/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_platform/include/pico/platform.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
   generated/pico_base/pico/config_autogen.h \
   generated/pico_base/pico/version.h \
@@ -3358,6 +3412,7 @@ CMakeFiles/gif_screen_driver.dir/M_/house-projects/Christmas/display-screen-ws28
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_platform/include/pico/platform.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
   M:/house-projects/Christmas/display-screen-ws2812b/FatFs_SPI/ff15/source/ff.h \
   M:/house-projects/Christmas/display-screen-ws2812b/FatFs_SPI/ff15/source/ffconf.h \
@@ -3614,6 +3669,7 @@ CMakeFiles/gif_screen_driver.dir/M_/house-projects/Christmas/display-screen-ws28
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_platform/include/pico/platform.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
   M:/house-projects/Christmas/display-screen-ws2812b/FatFs_SPI/ff15/source/ff.h \
   M:/house-projects/Christmas/display-screen-ws2812b/FatFs_SPI/ff15/source/ffconf.h \
@@ -3707,6 +3763,7 @@ CMakeFiles/gif_screen_driver.dir/gif_screen_driver.c.obj: M:/house-projects/Chri
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_multicore/include/pico/multicore.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_platform/include/pico/platform.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
   M:/house-projects/Christmas/display-screen-ws2812b/FatFs_SPI/ff15/source/ff.h \
   M:/house-projects/Christmas/display-screen-ws2812b/FatFs_SPI/ff15/source/ffconf.h \
@@ -3716,6 +3773,7 @@ CMakeFiles/gif_screen_driver.dir/gif_screen_driver.c.obj: M:/house-projects/Chri
   M:/house-projects/Christmas/display-screen-ws2812b/FatFs_SPI/sd_driver/spi.h \
   generated/pico_base/pico/config_autogen.h \
   generated/pico_base/pico/version.h \
+  M:/house-projects/Christmas/display-screen-ws2812b/gif_screen_driver/gamma.h \
   M:/house-projects/Christmas/display-screen-ws2812b/gif_screen_driver/gifdec.h \
   M:/house-projects/Christmas/display-screen-ws2812b/gif_screen_driver/ssd1306.h \
   C:/VSARM/armcc/10\ 2021.10/arm-none-eabi/include/_ansi.h \
@@ -3936,6 +3994,7 @@ CMakeFiles/gif_screen_driver.dir/ssd1306.c.obj: M:/house-projects/Christmas/disp
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_platform/include/pico/platform.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio/include/pico/stdio.h \
+  C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h \
   C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_usb/include/pico/stdio_usb.h \
   generated/pico_base/pico/config_autogen.h \
   generated/pico_base/pico/version.h \
@@ -4333,6 +4392,8 @@ C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/clocks
 
 C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/io_bank0.h:
 
+C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h:
+
 C:/VSARM/sdk/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/pads_bank0.h:
 
 C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c:
@@ -4501,6 +4562,8 @@ C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c:
 
 C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c:
 
+C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c:
+
 C:/VSARM/sdk/pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c:
 
 M:/house-projects/Christmas/display-screen-ws2812b/FatFs_SPI/sd_driver/sd_card.c:
@@ -4548,6 +4611,8 @@ M:/house-projects/Christmas/display-screen-ws2812b/FatFs_SPI/src/glue.c:
 M:/house-projects/Christmas/display-screen-ws2812b/FatFs_SPI/src/my_debug.c:
 
 M:/house-projects/Christmas/display-screen-ws2812b/gif_screen_driver/gif_screen_driver.c:
+
+M:/house-projects/Christmas/display-screen-ws2812b/gif_screen_driver/gamma.h:
 
 M:/house-projects/Christmas/display-screen-ws2812b/gif_screen_driver/ssd1306.h:
 

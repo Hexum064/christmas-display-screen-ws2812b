@@ -75,6 +75,7 @@ CMakeFiles/gif_screen_driver.dir/gif_screen_driver.c.obj: \
  C:\VSARM\sdk\pico\pico-sdk\src\rp2040\hardware_structs\include/hardware/structs/uart.h \
  C:\VSARM\sdk\pico\pico-sdk\src\rp2040\hardware_regs\include/hardware/regs/uart.h \
  C:\VSARM\sdk\pico\pico-sdk\src\rp2040\hardware_regs\include/hardware/regs/dreq.h \
+ C:\VSARM\sdk\pico\pico-sdk\src\rp2_common\pico_stdio_uart\include/pico/stdio_uart.h \
  C:\VSARM\sdk\pico\pico-sdk\src\rp2_common\pico_stdio_usb\include/pico/stdio_usb.h \
  C:\VSARM\sdk\pico\pico-sdk\src\rp2_common\hardware_dma\include/hardware/dma.h \
  C:\VSARM\sdk\pico\pico-sdk\src\rp2040\hardware_structs\include/hardware/structs/dma.h \
@@ -100,4 +101,5 @@ CMakeFiles/gif_screen_driver.dir/gif_screen_driver.c.obj: \
  c:\vsarm\armcc\102021~1.10\arm-none-eabi\include\sys\_locale.h \
  c:\vsarm\armcc\102021~1.10\arm-none-eabi\include\strings.h \
  c:\vsarm\armcc\102021~1.10\arm-none-eabi\include\sys\string.h \
- M:\house-projects\Christmas\display-screen-ws2812b\gif_screen_driver\gifdec.h
+ M:\house-projects\Christmas\display-screen-ws2812b\gif_screen_driver\gifdec.h \
+ M:\house-projects\Christmas\display-screen-ws2812b\gif_screen_driver\gamma.h
